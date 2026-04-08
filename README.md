@@ -4,7 +4,7 @@ Fullstack Developer focused on modern web applications.
 
 ## 🚀 Current Project
 **IncidentHub** – incident management SaaS-style application  
-Stack: React, Vue.js, TypeScript, Next.js, Node.js, PostgreSQL
+Stack: React, TypeScript, Next.js, Node.js, PostgreSQL
 
 ## 🛠 Tech Stack
 - React
